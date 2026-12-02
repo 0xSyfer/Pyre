@@ -31,7 +31,7 @@ Drop your X archive. A model trained on your own replies finds the noise draggin
 
 FREE: Drop your X archive, get the full diagnosis · Pyre Brain learns your noise · Triage and explorer · 150 deletions a day.
 PRO ($9/month or $49 once): Unlimited deletions with Torch autopilot · Guard: a live score in X's reply box · Fast pace, up to 30,000 a day.
-Want every Syfer app? The Syfer Suite unlocks Aurora, Flock, Snip, Sniff and Pyre: $24/month or $199 once.
+Want every Syfer app? Fusion unlocks Aurora, Flock, Snip, Sniff and Pyre: $24/month or $199 once.
 
 PRIVATE BY DESIGN
 • Your archive never leaves your browser
