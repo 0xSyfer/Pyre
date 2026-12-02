@@ -1,0 +1,12 @@
+# Never published: your archive and analysis, builds, local tools, secrets
+workspace/
+dist/
+release/
+node_modules/
+.claude/
+.DS_Store
+legacy/filler_reply_ids.txt
+*.pem
+.env
+.env.*
+!.env.example

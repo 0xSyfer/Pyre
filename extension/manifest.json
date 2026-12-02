@@ -1,0 +1,69 @@
+{
+  "manifest_version": 3,
+  "name": "Pyre: burn the replies killing your reach",
+  "short_name": "Pyre",
+  "version": "2.2.0",
+  "description": "Drop your X archive: a model finds the replies dragging down your reach and deletes them for you. Runs in your browser.",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  },
+  "action": {
+    "default_title": "Open Pyre",
+    "default_icon": {
+      "16": "icons/16.png",
+      "32": "icons/32.png"
+    }
+  },
+  "background": {
+    "service_worker": "sw.js",
+    "type": "module"
+  },
+  "permissions": [
+    "storage",
+    "unlimitedStorage",
+    "alarms",
+    "scripting",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://x.com/*",
+    "https://twitter.com/*",
+    "https://abs.twimg.com/*",
+    "https://cdn.syndication.twimg.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "xclient.js",
+        "guard.js",
+        "shared/*.js"
+      ],
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*"
+      ]
+    }
+  ],
+  "minimum_chrome_version": "116",
+  "homepage_url": "https://syfer.fun/pyre/",
+  "externally_connectable": {
+    "matches": [
+      "https://syfer.fun/*"
+    ]
+  }
+}

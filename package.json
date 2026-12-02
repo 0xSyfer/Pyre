@@ -1,0 +1,20 @@
+{
+  "name": "pyre",
+  "version": "2.2.0",
+  "description": "Pyre — drop your X archive: a model finds and deletes the replies dragging down your reach. 100% local.",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "pyre": "bin/pyre.js"
+  },
+  "scripts": {
+    "start": "node bin/pyre.js serve",
+    "build": "node bin/pyre.js build",
+    "analyze": "node bin/pyre.js analyze",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "PolyForm-Noncommercial-1.0.0"
+}
